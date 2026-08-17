@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nishanth J - Full Stack Developer, AI & Cloud Engineer. Portfolio showcasing real-world AI platforms, fullstack systems, and innovative engineering projects.">
+  <meta name="keywords" content="Nishanth J, Full Stack Developer, Computer Science, AI, Cloud, KSR College of Engineering, React, Node.js, Python, Java, Portfolio">
+  <meta name="author" content="Nishanth J">
+  <meta property="og:title" content="Nishanth J | Full Stack Developer • AI • Cloud">
+  <meta property="og:description" content="Explore selected works, AI platforms, skills, and certifications of Nishanth J.">
+  <meta property="og:type" content="website">
+  
+  <title>Nishanth J | Full Stack Developer • AI • Cloud</title>
+
+  <!-- Google Fonts: Outfit, Plus Jakarta Sans, Fira Code -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Fira+Code:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Ambient Particle Canvas Background -->
+  <canvas id="bg-canvas" class="bg-canvas"></canvas>
+
+  <!-- Floating Background Glow Orbs -->
+  <div class="glow-orb orb-1"></div>
+  <div class="glow-orb orb-2"></div>
+  <div class="glow-orb orb-3"></div>
+
+  <!-- Header / Navigation Bar -->
+  <header class="header" id="header">
+    <nav class="nav-container container">
+      <a href="#hero" class="nav-logo" id="nav-logo">
+        <span class="logo-text">NISHANTH</span><span class="logo-accent"> J</span>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <ul class="nav-menu" id="nav-menu">
+        <li class="nav-item"><a href="#hero" class="nav-link active"><span class="nav-num">00</span> Home</a></li>
+        <li class="nav-item"><a href="#profile" class="nav-link"><span class="nav-num">01</span> Profile</a></li>
+        <li class="nav-item"><a href="#featured" class="nav-link"><span class="nav-num">02</span> Featured AI</a></li>
+        <li class="nav-item"><a href="#work" class="nav-link"><span class="nav-num">03</span> Work</a></li>
+        <li class="nav-item"><a href="#skills" class="nav-link"><span class="nav-num">04</span> Skills</a></li>
+        <li class="nav-item"><a href="#education" class="nav-link"><span class="nav-num">05</span> Education</a></li>
+        <li class="nav-item"><a href="#certifications" class="nav-link"><span class="nav-num">06</span> Verifications</a></li>
+        <li class="nav-item"><a href="#contact" class="nav-link"><span class="nav-num">07</span> Connect</a></li>
+      </ul>
+
+      <!-- Nav Actions (Theme Toggle & CTA) -->
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle Theme" title="Toggle Theme">
+          <i class="fa-solid fa-moon moon-icon"></i>
+          <i class="fa-solid fa-sun sun-icon"></i>
+        </button>
+        <a href="#contact" class="btn btn-sm btn-primary nav-cta">Let's Connect</a>
+        <button class="menu-toggle-btn" id="menu-toggle" aria-label="Toggle Menu">
+          <i class="fa-solid fa-bars-staggered menu-open-icon"></i>
+          <i class="fa-solid fa-xmark menu-close-icon"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-section section" id="hero">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-subhead-banner reveal-fade">
+            <span class="banner-pill">CYBERSECURITY</span>
+            <span class="banner-dot">•</span>
+            <span class="banner-pill">TECHNOLOGY</span>
+            <span class="banner-dot">•</span>
+            <span class="banner-pill">AI</span>
+          </div>
+
+          <div class="status-badge reveal-fade">
+            <span class="status-dot"></span>
+            <span>OPEN TO INTERNSHIPS &amp; TECHNICAL COLLABORATIONS</span>
+          </div>
+
+          <h1 class="hero-title reveal-fade">
+            Hi, I'm <span class="text-gradient">Nishanth J</span>
+            <br>
+            <span class="dynamic-text-wrapper">
+              Building <span class="dynamic-role" id="dynamic-role"></span><span class="typing-cursor">|</span>
+            </span>
+          </h1>
+
+          <p class="hero-description reveal-fade">
+            Third-year B.E. Computer Science and Engineering student specialized in full stack, crafting practical and high-impact solutions across <strong>Full Stack, Artificial Intelligence, and Cloud Technologies</strong>.
+          </p>
+
+          <!-- Quick Metrics Banner -->
+          <div class="hero-metrics-row reveal-fade">
+            <div class="metric-pill">
+              <span class="metric-val">03+</span>
+              <span class="metric-lbl">Years Academic Journey</span>
+            </div>
+            <div class="metric-pill">
+              <span class="metric-val">10+</span>
+              <span class="metric-lbl">Hands-on Builds</span>
+            </div>
+            <div class="metric-pill">
+              <span class="metric-val">Full Stack + AI</span>
+              <span class="metric-lbl">Areas of Focus</span>
+            </div>
+          </div>
+
+          <div class="hero-cta-group reveal-fade">
+            <a href="#work" class="btn btn-primary">
+              <span>View Selected Work</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <i class="fa-regular fa-envelope"></i>
+              <span>Get In Touch</span>
+            </a>
+            <a href="#certifications" class="btn btn-glass" id="download-cv-btn" title="View Internship Certifications">
+              <i class="fa-solid fa-certificate"></i>
+              <span>Certifications</span>
+            </a>
+          </div>
+
+          <!-- Social Links -->
+          <div class="hero-socials reveal-fade">
+            <span class="socials-label">Direct Connect:</span>
+            <div class="social-links">
+              <a href="https://github.com/NishanthJ-2006" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://linkedin.com/in/nishanthj-becse937" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+              <a href="mailto:nishanthj937@gmail.com" class="social-icon" aria-label="Email">
+                <i class="fa-solid fa-envelope"></i>
+              </a>
+              <a href="tel:+918148071598" class="social-icon" aria-label="Phone">
+                <i class="fa-solid fa-phone"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual / Avatar Card -->
+        <div class="hero-visual reveal-scale">
+          <div class="avatar-card">
+            <div class="avatar-glass-backdrop"></div>
+            <div class="avatar-inner">
+              <div class="avatar-img-container">
+                <!-- User Photo Image (with automatic fallback to illustrated avatar if not present) -->
+                <img src="Nishanth_hero_photo.png" alt="Nishanth J" class="avatar-photo-img" onerror="this.style.display='none'; document.getElementById('avatar-svg-fallback').style.display='block';">
+                
+                <!-- Fallback SVG Avatar -->
+                <svg id="avatar-svg-fallback" class="avatar-svg" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#6366f1" />
+                      <stop offset="50%" stop-color="#8b5cf6" />
+                      <stop offset="100%" stop-color="#06b6d4" />
+                    </linearGradient>
+                    <linearGradient id="shirtGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#1e1b4b" />
+                      <stop offset="100%" stop-color="#312e81" />
+                    </linearGradient>
+                  </defs>
+                  <circle cx="100" cy="100" r="90" fill="url(#avatarGrad)" fill-opacity="0.15" stroke="url(#avatarGrad)" stroke-width="2"/>
+                  <circle cx="100" cy="80" r="38" fill="#fdba74"/>
+                  <path d="M62 76C62 55 78 40 100 40C122 40 138 55 138 76C138 78 135 84 130 84C125 84 123 72 118 70C110 67 90 67 82 70C77 72 75 84 70 84C65 84 62 78 62 76Z" fill="#0f172a"/>
+                  <rect x="74" y="74" width="22" height="15" rx="4" stroke="#0f172a" stroke-width="3" fill="rgba(6,182,212,0.2)"/>
+                  <rect x="104" y="74" width="22" height="15" rx="4" stroke="#0f172a" stroke-width="3" fill="rgba(6,182,212,0.2)"/>
+                  <line x1="96" y1="81" x2="104" y2="81" stroke="#0f172a" stroke-width="3"/>
+                  <path d="M88 98Q100 106 112 98" stroke="#7c2d12" stroke-width="3" stroke-linecap="round" fill="none"/>
+                  <path d="M45 180C45 140 70 125 100 125C130 125 155 140 155 180Z" fill="url(#shirtGrad)"/>
+                  <rect x="68" y="145" width="64" height="40" rx="4" fill="#0f172a" stroke="#6366f1" stroke-width="2"/>
+                  <path d="M96 160L92 165L96 170M104 160L108 165L104 170" stroke="#06b6d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+
+              <!-- Floating Tech Badges -->
+              <div class="floating-badge badge-top-right float-anim-1">
+                <i class="fa-brands fa-react text-cyan"></i>
+                <span>React &amp; TS</span>
+              </div>
+              <div class="floating-badge badge-mid-left float-anim-2">
+                <i class="fa-brands fa-node-js text-emerald"></i>
+                <span>Node.js</span>
+              </div>
+              <div class="floating-badge badge-bottom-right float-anim-3">
+                <i class="fa-brands fa-python text-violet"></i>
+                <span>Python &amp; AI</span>
+              </div>
+              <div class="floating-badge badge-bottom-left float-anim-4">
+                <i class="fa-brands fa-aws text-orange"></i>
+                <span>AWS &amp; DynamoDB</span>
+              </div>
+            </div>
+
+            <!-- Terminal Code Card -->
+            <div class="code-snippet-box">
+              <div class="code-header">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+                <span class="code-title">nishanth.config.ts</span>
+              </div>
+              <pre><code><span class="code-keyword">const</span> <span class="code-var">engineer</span> = {
+  <span class="code-prop">name</span>: <span class="code-string">"Nishanth J"</span>,
+  <span class="code-prop">role</span>: <span class="code-string">"Full Stack &amp; AI Builder"</span>,
+  <span class="code-prop">college</span>: <span class="code-string">"K.S.R College of Engineering"</span>,
+  <span class="code-prop">focus</span>: [<span class="code-string">"Full Stack"</span>, <span class="code-string">"AI Agents"</span>, <span class="code-string">"Cloud"</span>],
+  <span class="code-func">status</span>: () =&gt; <span class="code-string">"Ready to Build &amp; Deploy"</span>
+};</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 01: PROFILE / ABOUT -->
+    <section class="about-section section" id="profile">
+      <div class="container">
+        <div class="section-header reveal-fade">
+          <span class="section-subtitle"><i class="fa-solid fa-terminal"></i> 01 // PROFILE</span>
+          <h2 class="section-title">Who <span class="text-gradient">I Am</span></h2>
+          <div class="section-line"></div>
+          <p class="section-tagline">TECHNOLOGY WITH PURPOSE.</p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Story & Values -->
+          <div class="about-story glass-card reveal-slide-left">
+            <div class="about-tag">
+              <i class="fa-solid fa-microchip"></i> Academic &amp; Engineering Focus
+            </div>
+            <h3 class="about-heading">Building practical solutions across Full Stack, Artificial Intelligence, and Cloud Technologies.</h3>
+            <p class="about-text">
+              I'm a third-year <strong>B.E. Computer Science and Engineering</strong> student specialized in full stack, passionate about building practical solutions across fullstack, AI, and cloud technologies.
+            </p>
+            <p class="about-text">
+              My interests span full-stack development, artificial intelligence, and cloud architectures. I enjoy turning ideas into functional products and continuously improving my technical skills through hands-on projects.
+            </p>
+
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <div class="highlight-icon"><i class="fa-solid fa-code"></i></div>
+                <div>
+                  <h4>Full Stack Specialization</h4>
+                  <p>Building end-to-end architectures from responsive React frontends to robust Node/Flask backend APIs.</p>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <div class="highlight-icon"><i class="fa-solid fa-brain"></i></div>
+                <div>
+                  <h4>AI &amp; Smart Agent Integration</h4>
+                  <p>Developing voice-driven AI evaluation systems, resume intelligence, and adaptive LLM workflows.</p>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <div class="highlight-icon"><i class="fa-solid fa-cloud"></i></div>
+                <div>
+                  <h4>Cloud &amp; Database Systems</h4>
+                  <p>Experience deploying scalable cloud backends, AWS DynamoDB integrations, and SQL/NoSQL architectures.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Key Stats & Details -->
+          <div class="about-stats-wrapper reveal-slide-right">
+            <div class="stats-grid">
+              <div class="stat-card glass-card">
+                <div class="stat-icon-wrap bg-violet-glow">
+                  <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <div class="stat-number" data-target="3">0</div>
+                <span class="stat-plus">+</span>
+                <p class="stat-label">Years Academic Journey</p>
+              </div>
+
+              <div class="stat-card glass-card">
+                <div class="stat-icon-wrap bg-cyan-glow">
+                  <i class="fa-solid fa-laptop-code"></i>
+                </div>
+                <div class="stat-number" data-target="10">0</div>
+                <span class="stat-plus">+</span>
+                <p class="stat-label">Hands-on Builds</p>
+              </div>
+            </div>
+
+            <!-- Quick Fact Box -->
+            <div class="personal-info-box glass-card">
+              <h4 class="info-box-title"><i class="fa-solid fa-circle-info"></i> Candidate Profile Overview</h4>
+              <div class="info-list">
+                <div class="info-item">
+                  <span class="info-key">Full Name:</span>
+                  <span class="info-val">Nishanth J</span>
+                </div>
+                <div class="info-item">
+                  <span class="info-key">Education:</span>
+                  <span class="info-val">B.E. CSE (2024 - 2028)</span>
+                </div>
+                <div class="info-item">
+                  <span class="info-key">Institution:</span>
+                  <span class="info-val">K.S.R College of Engineering</span>
+                </div>
+                <div class="info-item">
+                  <span class="info-key">Location:</span>
+                  <span class="info-val">Tiruchengode, Tamil Nadu, India</span>
+                </div>
+                <div class="info-item">
+                  <span class="info-key">Opportunity:</span>
+                  <span class="info-val text-emerald"><i class="fa-solid fa-circle-check"></i> Open for Internships</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 02: FEATURED SOLUTION / WHAT I BUILD (Flagship AI Platform) -->
+    <section class="featured-section section" id="featured">
+      <div class="container">
+        <div class="section-header reveal-fade">
+          <span class="section-subtitle"><i class="fa-solid fa-layer-group"></i> 02 // FEATURED SOLUTION</span>
+          <h2 class="section-title">What <span class="text-gradient">I Build</span></h2>
+          <div class="section-line"></div>
+          <p class="section-intro">AI INTERVIEW PREPARATION &amp; PLACEMENT READINESS PLATFORM (IntervAI)</p>
+        </div>
+
+        <!-- Featured Flagship Banner Card -->
+        <div class="flagship-banner glass-card reveal-scale">
+          <div class="flagship-header">
+            <div class="flagship-badge">
+              <span class="flagship-dot"></span>
+              <span>FLAGSHIP SYSTEM • ACTIVE DEVELOPMENT &amp; BUILD</span>
+            </div>
+            <h3 class="flagship-title">IntervAI — Intelligent Placement Readiness Ecosystem</h3>
+            <p class="flagship-desc">
+              An interactive, voice-enabled AI preparation platform generating tailormade interview questions and analyzing candidate resumes in real time to maximize placement success.
+            </p>
+          </div>
+
+          <!-- 4 Pillars Grid -->
+          <div class="pillars-grid">
+            <div class="pillar-card">
+              <div class="pillar-num">01</div>
+              <div class="pillar-icon"><i class="fa-solid fa-headset text-cyan"></i></div>
+              <h4 class="pillar-title">AI Interview Prep &amp; Placement Readiness</h4>
+              <p class="pillar-text">Interactive, voice-enabled AI preparation platform generating tailormade interview questions tailored to student profiles.</p>
+              <div class="pillar-status"><i class="fa-solid fa-circle-notch fa-spin"></i> ACTIVE DEVELOPMENT &amp; BUILD</div>
+            </div>
+
+            <div class="pillar-card">
+              <div class="pillar-num">02</div>
+              <div class="pillar-icon"><i class="fa-solid fa-file-invoice text-violet"></i></div>
+              <h4 class="pillar-title">Contextual Skill Parsing (Resume Intelligence)</h4>
+              <p class="pillar-text">Targeted parsing tool that scans resumes to extract technical terms and match candidate claims with domain-specific question models.</p>
+              <div class="pillar-status"><i class="fa-solid fa-circle-notch fa-spin"></i> ACTIVE DEVELOPMENT &amp; BUILD</div>
+            </div>
+
+            <div class="pillar-card">
+              <div class="pillar-num">03</div>
+              <div class="pillar-icon"><i class="fa-solid fa-microphone-lines text-emerald"></i></div>
+              <h4 class="pillar-title">Real-Time Speech Evaluation (Voice Mock Interviews)</h4>
+              <p class="pillar-text">Voice-to-text speech recognition enabling interactive, real-time mock interviews with adaptive question flow.</p>
+              <div class="pillar-status"><i class="fa-solid fa-circle-notch fa-spin"></i> ACTIVE DEVELOPMENT &amp; BUILD</div>
+            </div>
+
+            <div class="pillar-card">
+              <div class="pillar-num">04</div>
+              <div class="pillar-icon"><i class="fa-solid fa-chart-pie text-amber"></i></div>
+              <h4 class="pillar-title">Automated Performance Feedback (Placement Analytics)</h4>
+              <p class="pillar-text">Instant grading on candidate technical, full-stack, and system architecture logic to provide actionable placement guidance.</p>
+              <div class="pillar-status"><i class="fa-solid fa-circle-notch fa-spin"></i> ACTIVE DEVELOPMENT &amp; BUILD</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 03: SELECTED WORK / PROJECTS -->
+    <section class="projects-section section" id="work">
+      <div class="container">
+        <div class="section-header reveal-fade">
+          <span class="section-subtitle"><i class="fa-solid fa-briefcase"></i> 03 // WORK</span>
+          <h2 class="section-title">Selected <span class="text-gradient">Work</span></h2>
+          <div class="section-line"></div>
+          <p class="section-intro">PROJECTS BUILT TO SOLVE REAL PROBLEMS.</p>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid" id="projects-grid">
+
+          <!-- Project 01: AI Interview Preparation Platform -->
+          <article class="project-card glass-card reveal-fade" data-category="ai">
+            <div class="project-img-wrapper">
+              <div class="project-preview-mockup bg-gradient-project-1">
+                <div class="mockup-header">
+                  <span></span><span></span><span></span>
+                  <div class="mockup-status-live"><i class="fa-solid fa-wifi"></i> LIVE_FEED</div>
+                </div>
+                <div class="mockup-content">
+                  <div class="mockup-ai-orb">
+                    <i class="fa-solid fa-brain"></i>
+                  </div>
+                  <div class="mockup-floating-pill"><i class="fa-solid fa-microphone"></i> IntervAI Voice Stream</div>
+                  <div class="terminal-micro-status">
+                    <span>PARSE_STATUS: ACTIVESCANNING...</span>
+                    <span>VERIFYING CERTIFICATES...SECURE CONNECTION</span>
+                  </div>
+                </div>
+              </div>
+              <div class="project-overlay">
+                <a href="https://github.com/NishanthJ-2006" target="_blank" rel="noopener noreferrer" class="overlay-link" title="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+                <a href="#" class="overlay-link demo-trigger" data-title="AI Interview Preparation Platform" title="Preview Details"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-num-badge">PROJECT 01</div>
+              <h3 class="project-title">AI Interview Preparation Platform</h3>
+              <p class="project-desc">
+                An interactive preparation tool generating tailormade AI questions and analyzing candidate resumes through voice communication.
+              </p>
+              <div class="project-tags">
+                <span class="tag">React</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">AI Agents</span>
+                <span class="tag">+2 MORE</span>
+              </div>
+              <div class="project-footer">
+                <a href="https://github.com/NishanthJ-2006" target="_blank" rel="noopener noreferrer" class="project-btn-link"><i class="fa-brands fa-github"></i> Source Code</a>
+                <a href="#" class="project-btn-link demo-trigger" data-title="AI Interview Preparation Platform"><i class="fa-solid fa-arrow-up-right-from-square"></i> Explore Build</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02: Resume Scanner & Question Generator -->
+          <article class="project-card glass-card reveal-fade" data-category="fullstack">
+            <div class="project-img-wrapper">
+              <div class="project-preview-mockup bg-gradient-project-2">
+                <div class="mockup-header">
+                  <span></span><span></span><span></span>
+                  <div class="mockup-status-live"><i class="fa-solid fa-code-compare"></i> PARSER_V2</div>
+                </div>
+                <div class="mockup-content">
+                  <div class="mockup-chart-row">
+                    <div class="mockup-bar b1"></div>
+                    <div class="mockup-bar b2"></div>
+                    <div class="mockup-bar b3"></div>
+                    <div class="mockup-bar b4"></div>
+                  </div>
+                  <div class="mockup-floating-pill"><i class="fa-solid fa-file-lines"></i> Resume Intelligence Engine</div>
+                </div>
+              </div>
+              <div class="project-overlay">
+                <a href="https://github.com/NishanthJ-2006" target="_blank" rel="noopener noreferrer" class="overlay-link" title="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+                <a href="#" class="overlay-link demo-trigger" data-title="Resume Scanner & Question Generator" title="Preview Details"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-num-badge">PROJECT 02</div>
+              <h3 class="project-title">Resume Scanner &amp; Question Generator</h3>
+              <p class="project-desc">
+                Targeted parsing tool that scans resumes to generate context-specific interview questions with support for voice typing.
+              </p>
+              <div class="project-tags">
+                <span class="tag">React</span>
+                <span class="tag">Tailwind CSS</span>
+                <span class="tag">Express</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">+2 MORE</span>
+              </div>
+              <div class="project-footer">
+                <a href="https://github.com/NishanthJ-2006" target="_blank" rel="noopener noreferrer" class="project-btn-link"><i class="fa-brands fa-github"></i> Source Code</a>
+                <a href="#" class="project-btn-link demo-trigger" data-title="Resume Scanner & Question Generator"><i class="fa-solid fa-arrow-up-right-from-square"></i> Explore Build</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 03: Cloud-Based Attendance System -->
+          <article class="project-card glass-card reveal-fade" data-category="cloud">
+            <div class="project-img-wrapper">
+              <div class="project-preview-mockup bg-gradient-project-3">
+                <div class="mockup-header">
+                  <span></span><span></span><span></span>
+                  <div class="mockup-status-live"><i class="fa-solid fa-cloud"></i> AWS_SYNC</div>
+                </div>
+                <div class="mockup-content">
+                  <div class="mockup-crypto-row">
+                    <div class="crypto-badge"><i class="fa-solid fa-qrcode"></i> Dynamic QR Code</div>
+                    <div class="crypto-sparkline"></div>
+                  </div>
+                  <div class="mockup-floating-pill"><i class="fa-solid fa-database"></i> DynamoDB Realtime Stream</div>
+                </div>
+              </div>
+              <div class="project-overlay">
+                <a href="https://github.com/NishanthJ-2006" target="_blank" rel="noopener noreferrer" class="overlay-link" title="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+                <a href="#" class="overlay-link demo-trigger" data-title="Cloud-Based Attendance System" title="Preview Details"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-num-badge">PROJECT 03</div>
+              <h3 class="project-title">Cloud-Based Attendance System</h3>
+              <p class="project-desc">
+                QR-code-based attendance management system with real-time reporting dashboards and cloud database sync.
+              </p>
+              <div class="project-tags">
+                <span class="tag">React</span>
+                <span class="tag">Tailwind CSS</span>
+                <span class="tag">AWS</span>
+                <span class="tag">DynamoDB</span>
+                <span class="tag">+2 MORE</span>
+              </div>
+              <div class="project-footer">
+                <a href="https://github.com/NishanthJ-2006" target="_blank" rel="noopener noreferrer" class="project-btn-link"><i class="fa-brands fa-github"></i> Source Code</a>
+                <a href="#" class="project-btn-link demo-trigger" data-title="Cloud-Based Attendance System"><i class="fa-solid fa-arrow-up-right-from-square"></i> Explore Build</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 04: SKILLS & TECH STACK -->
+    <section class="skills-section section" id="skills">
+      <div class="container">
+        <div class="section-header reveal-fade">
+          <span class="section-subtitle"><i class="fa-solid fa-layer-group"></i> 04 // SKILLS</span>
+          <h2 class="section-title">Tech <span class="text-gradient">Stack</span></h2>
+          <div class="section-line"></div>
+          <p class="section-intro">ENGINEERED FOR SCALABILITY, PERFORMANCE, AND CLEAN ARCHITECTURE.</p>
+        </div>
+
+        <div class="skills-grid-structured">
+          <!-- Programming Category -->
+          <div class="skill-category-box glass-card reveal-slide-left">
+            <div class="skill-cat-header">
+              <i class="fa-solid fa-code text-cyan"></i>
+              <h3>Programming Languages</h3>
+            </div>
+            <div class="skill-tags-group">
+              <div class="skill-chip"><i class="fa-brands fa-java text-orange"></i> Java</div>
+              <div class="skill-chip"><i class="fa-brands fa-python text-violet"></i> Python</div>
+              <div class="skill-chip"><i class="fa-brands fa-js text-yellow"></i> JavaScript</div>
+              <div class="skill-chip"><i class="fa-solid fa-database text-amber"></i> SQL</div>
+              <div class="skill-chip"><i class="fa-brands fa-css3-alt text-cyan"></i> CSS3</div>
+            </div>
+          </div>
+
+          <!-- Frontend Category -->
+          <div class="skill-category-box glass-card reveal-slide-right">
+            <div class="skill-cat-header">
+              <i class="fa-solid fa-palette text-violet"></i>
+              <h3>Frontend Technologies</h3>
+            </div>
+            <div class="skill-tags-group">
+              <div class="skill-chip"><i class="fa-brands fa-react text-cyan"></i> React.js</div>
+              <div class="skill-chip"><i class="fa-brands fa-html5 text-orange"></i> HTML5</div>
+              <div class="skill-chip"><i class="fa-solid fa-wind text-cyan"></i> Tailwind CSS</div>
+              <div class="skill-chip"><i class="fa-solid fa-mobile-screen-button text-emerald"></i> Responsive Design</div>
+            </div>
+          </div>
+
+          <!-- Backend Category -->
+          <div class="skill-category-box glass-card reveal-slide-left">
+            <div class="skill-cat-header">
+              <i class="fa-solid fa-server text-emerald"></i>
+              <h3>Backend Technologies</h3>
+            </div>
+            <div class="skill-tags-group">
+              <div class="skill-chip"><i class="fa-brands fa-node-js text-emerald"></i> Node.js</div>
+              <div class="skill-chip"><i class="fa-solid fa-pepper-hot text-red"></i> Flask</div>
+              <div class="skill-chip"><i class="fa-solid fa-network-wired text-cyan"></i> RESTful APIs</div>
+            </div>
+          </div>
+
+          <!-- Database Category -->
+          <div class="skill-category-box glass-card reveal-slide-right">
+            <div class="skill-cat-header">
+              <i class="fa-solid fa-database text-amber"></i>
+              <h3>Databases &amp; Cloud Stores</h3>
+            </div>
+            <div class="skill-tags-group">
+              <div class="skill-chip"><i class="fa-solid fa-server text-blue"></i> MySQL</div>
+              <div class="skill-chip"><i class="fa-solid fa-cloud text-cyan"></i> Cloud Databases</div>
+              <div class="skill-chip"><i class="fa-brands fa-aws text-orange"></i> AWS DynamoDB</div>
+            </div>
+          </div>
+
+          <!-- Tools Category -->
+          <div class="skill-category-box glass-card full-width-cat reveal-fade">
+            <div class="skill-cat-header">
+              <i class="fa-solid fa-toolbox text-orange"></i>
+              <h3>Tools, IDEs &amp; AI Dev Workflows</h3>
+            </div>
+            <div class="skill-tags-group">
+              <div class="skill-chip"><i class="fa-brands fa-git-alt text-orange"></i> Git</div>
+              <div class="skill-chip"><i class="fa-brands fa-github text-primary"></i> GitHub</div>
+              <div class="skill-chip"><i class="fa-solid fa-code text-blue"></i> VS Code</div>
+              <div class="skill-chip"><i class="fa-solid fa-arrow-pointer text-violet"></i> Cursor</div>
+              <div class="skill-chip"><i class="fa-solid fa-atom text-cyan"></i> Antigravity</div>
+              <div class="skill-chip"><i class="fa-solid fa-robot text-purple"></i> Claude Code</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 05: EDUCATION -->
+    <section class="education-section section" id="education">
+      <div class="container">
+        <div class="section-header reveal-fade">
+          <span class="section-subtitle"><i class="fa-solid fa-graduation-cap"></i> 05 // EDUCATION</span>
+          <h2 class="section-title">Academic <span class="text-gradient">Background</span></h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="timeline-wrapper">
+          <div class="timeline-item reveal-slide-left">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">B.E. CSE (2024 - 2028)</div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-role-header">
+                <div>
+                  <h3 class="timeline-role">B.E. Computer Science and Engineering</h3>
+                  <h4 class="timeline-company"><i class="fa-solid fa-building-columns"></i> K.S.R College of Engineering</h4>
+                  <p class="timeline-location"><i class="fa-solid fa-location-dot"></i> Tiruchengode, Tamil Nadu, India</p>
+                </div>
+                <span class="timeline-badge education">Active Student</span>
+              </div>
+              <div class="edu-specialization-pill">
+                <i class="fa-solid fa-star text-amber"></i> Specialized in Full Stack Development
+              </div>
+              <p class="timeline-desc">
+                Building an extensive foundation in computer science principles, algorithms, data structures, cloud architectures, artificial intelligence, and scalable web engineering.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 06: VERIFICATIONS / CERTIFICATIONS -->
+    <section class="certifications-section section" id="certifications">
+      <div class="container">
+        <div class="section-header reveal-fade">
+          <span class="section-subtitle"><i class="fa-solid fa-shield-check"></i> 06 // VERIFICATIONS</span>
+          <h2 class="section-title">Certifications &amp; <span class="text-gradient">Credentials</span></h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="certs-grid">
+          <!-- Internship Certificate Card -->
+          <div class="cert-card glass-card reveal-scale">
+            <div class="cert-header">
+              <div class="cert-icon-wrap bg-violet-glow">
+                <i class="fa-solid fa-award"></i>
+              </div>
+              <div class="cert-badge-verified">
+                <i class="fa-solid fa-circle-check"></i> VERIFIED CREDENTIAL
+              </div>
+            </div>
+            <h3 class="cert-title">Full Stack Developer Internship Certificate</h3>
+            <div class="cert-meta">
+              <div class="cert-meta-item">
+                <span class="meta-label">Issuing Authority:</span>
+                <span class="meta-val">ARPINA SOLUTIONS PVT LTD</span>
+              </div>
+              <div class="cert-meta-item">
+                <span class="meta-label">Date Issued:</span>
+                <span class="meta-val">Aug 2026</span>
+              </div>
+            </div>
+            <p class="cert-desc">
+              Successfully completed hands-on full-stack development internship curriculum covering frontend state architecture, backend API engineering, and real-time database management.
+            </p>
+            <div class="cert-actions">
+              <button class="btn btn-outline btn-sm cert-preview-btn" id="preview-cert-btn">
+                <i class="fa-solid fa-eye"></i> View Certificate Details
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 07: CONNECTION / CONTACT -->
+    <section class="contact-section section" id="contact">
+      <div class="container">
+        <div class="section-header reveal-fade">
+          <span class="section-subtitle"><i class="fa-solid fa-paper-plane"></i> 07 // CONNECTION</span>
+          <h2 class="section-title">Let's Build <span class="text-gradient">Something Useful</span></h2>
+          <div class="section-line"></div>
+          <p class="section-intro">Open to internships, industrial exposure, technical collaborations and opportunities to build meaningful technology.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Direct Details Column -->
+          <div class="contact-info-col reveal-slide-left">
+            <!-- Email -->
+            <div class="contact-card glass-card">
+              <div class="contact-icon bg-violet-glow"><i class="fa-solid fa-envelope"></i></div>
+              <div class="contact-card-text">
+                <span class="contact-card-label">Email Address</span>
+                <span class="contact-card-value" id="email-address-text">nishanthj937@gmail.com</span>
+              </div>
+              <button class="copy-btn" id="copy-email-btn" title="Copy Email to Clipboard">
+                <i class="fa-regular fa-copy"></i>
+                <span class="copy-tooltip">Copy</span>
+              </button>
+            </div>
+
+            <!-- Phone -->
+            <div class="contact-card glass-card">
+              <div class="contact-icon bg-cyan-glow"><i class="fa-solid fa-phone"></i></div>
+              <div class="contact-card-text">
+                <span class="contact-card-label">Phone &amp; WhatsApp</span>
+                <a href="tel:+918148071598" class="contact-card-value">+91 81480 71598</a>
+              </div>
+            </div>
+
+            <!-- Location -->
+            <div class="contact-card glass-card">
+              <div class="contact-icon bg-emerald-glow"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="contact-card-text">
+                <span class="contact-card-label">Location &amp; Mobility</span>
+                <span class="contact-card-value">Tiruchengode, Tamil Nadu, India (Open to Relocation / Remote)</span>
+              </div>
+            </div>
+
+            <!-- Profiles Card -->
+            <div class="social-connect-card glass-card">
+              <h4>Direct Profiles &amp; Repositories</h4>
+              <div class="social-pills-row">
+                <a href="https://github.com/NishanthJ-2006" target="_blank" rel="noopener noreferrer" class="social-pill"><i class="fa-brands fa-github"></i> github.com/NishanthJ-2006</a>
+                <a href="https://linkedin.com/in/nishanthj-becse937" target="_blank" rel="noopener noreferrer" class="social-pill"><i class="fa-brands fa-linkedin"></i> linkedin.com/in/nishanthj-becse937</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form Column -->
+          <div class="contact-form-col reveal-slide-right">
+            <form class="contact-form glass-card" id="contact-form" novalidate>
+              <h3 class="form-title">Send a Direct Message</h3>
+              
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name" class="form-label">Your Name <span class="required">*</span></label>
+                  <div class="input-wrap">
+                    <i class="fa-regular fa-user input-icon"></i>
+                    <input type="text" id="contact-name" name="name" class="form-input" placeholder="e.g. Recruiter / Collaborator" required>
+                  </div>
+                  <span class="error-msg" id="name-error"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-email" class="form-label">Your Email <span class="required">*</span></label>
+                  <div class="input-wrap">
+                    <i class="fa-regular fa-envelope input-icon"></i>
+                    <input type="email" id="contact-email" name="email" class="form-input" placeholder="name@company.com" required>
+                  </div>
+                  <span class="error-msg" id="email-error"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject" class="form-label">Opportunity / Subject</label>
+                <div class="input-wrap">
+                  <i class="fa-solid fa-tag input-icon"></i>
+                  <input type="text" id="contact-subject" name="subject" class="form-input" placeholder="Internship Offer / Project Collaboration / Inquiry">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message" class="form-label">Message <span class="required">*</span></label>
+                <div class="input-wrap textarea-wrap">
+                  <i class="fa-regular fa-comment-dots input-icon"></i>
+                  <textarea id="contact-message" name="message" class="form-input form-textarea" rows="5" placeholder="Hi Nishanth, we would love to connect with you regarding..." required></textarea>
+                </div>
+                <span class="error-msg" id="message-error"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary submit-btn" id="submit-btn">
+                <span class="btn-text">Transmit Message</span>
+                <i class="fa-solid fa-paper-plane btn-icon"></i>
+                <div class="btn-loader" style="display: none;"><i class="fa-solid fa-circle-notch fa-spin"></i></div>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-top">
+        <a href="#hero" class="nav-logo footer-logo">
+          <span class="logo-text">NISHANTH</span><span class="logo-accent"> J</span>
+        </a>
+        <p class="footer-tagline">CYBERSECURITY • TECHNOLOGY • AI &mdash; Building scalable fullstack and cloud solutions.</p>
+        <div class="footer-nav">
+          <a href="#hero">00 Home</a>
+          <a href="#profile">01 Profile</a>
+          <a href="#featured">02 Featured</a>
+          <a href="#work">03 Work</a>
+          <a href="#skills">04 Skills</a>
+          <a href="#education">05 Education</a>
+          <a href="#certifications">06 Certifications</a>
+          <a href="#contact">07 Connect</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="copyright">&copy; <span id="current-year">2026</span> Nishanth J. All rights reserved. Specialized in Full Stack &amp; AI Systems.</p>
+        <a href="#hero" class="back-to-top-btn" id="back-to-top" aria-label="Back to top" title="Back to top">
+          <i class="fa-solid fa-arrow-up"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Project Preview Modal -->
+  <div class="modal-overlay" id="preview-modal">
+    <div class="modal-card glass-card">
+      <button class="modal-close-btn" id="modal-close" aria-label="Close modal"><i class="fa-solid fa-xmark"></i></button>
+      <div class="modal-header">
+        <div class="modal-status-badge"><i class="fa-solid fa-circle-check"></i> Project Architecture Details</div>
+        <h3 id="modal-title" class="modal-title">Project Title</h3>
+      </div>
+      <div class="modal-body">
+        <div class="modal-preview-box">
+          <div class="mockup-header"><span></span><span></span><span></span></div>
+          <div class="modal-preview-visual">
+            <i class="fa-solid fa-laptop-code modal-icon"></i>
+            <p id="modal-subtitle">Interactive Full-Stack Architecture Showcase</p>
+          </div>
+        </div>
+        <p class="modal-desc" id="modal-desc">Detailed walkthrough and specifications for this project engineered by Nishanth J.</p>
+        <div class="modal-actions">
+          <a href="https://github.com/NishanthJ-2006" target="_blank" rel="noopener noreferrer" class="btn btn-outline"><i class="fa-brands fa-github"></i> View GitHub Repo</a>
+          <button class="btn btn-primary" id="modal-explore-btn"><i class="fa-solid fa-bolt"></i> Interactive Preview</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
